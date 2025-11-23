@@ -1,0 +1,56 @@
+/* --- GRATIS PROJE DEĞİŞKENLERİ (SON GÜNCEL) --- */
+:root {
+    /* 1. ANA HEADER RENGİ (Canlı Mor) */
+    /* Header.vue dosyasındaki Main Bar bu rengi kullanır */
+    --foreground: #851F8F;
+    
+    /* 2. ÜST BAR RENGİ (Daha Açık Mor) */
+    /* Header.vue dosyasındaki Top Bar bu rengi kullanır */
+    --primary-light: #9F40AB;
+    
+    /* 3. MENÜ YAZI RENGİ (Koyu Mor) */
+    /* NavMenu.vue dosyasındaki yazılar bu rengi kullanır */
+    --gratis-dark: #490e6f;
+
+    /* 4. HOVER (ÜZERİNE GELİNCE) RENGİ */
+    /* NavMenu.vue dosyasında hover olunca bu renk görünür */
+    --gratis-light: #851F8F;
+
+    /* DİĞER TEMEL RENKLER */
+    --background: #ffffff;
+    --text-color: #333333;
+    --border-color: rgba(255,255,255,0.3);
+}
+
+/* --- SAYFA SIFIRLAMA (RESET) --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- GENEL SAYFA AYARLARI --- */
+body {
+  min-height: 100vh;
+  color: var(--text-color);
+  background: var(--background);
+  
+  /* Gratis font ailesi */
+  font-family: Arial, Helvetica, sans-serif;
+  
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Link ve Liste Sıfırlamaları */
+a { 
+    text-decoration: none; 
+    color: inherit; 
+}
+
+ul { 
+    list-style: none; 
+}
